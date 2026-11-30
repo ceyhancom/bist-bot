@@ -33273,7 +33273,11 @@
     "stop": 7.5825,
     "target": 8.865,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 7.5825,
+    "exit_date": "2026-11-30",
+    "result_pct": -5.34,
+    "close_reason": "STOP"
   },
   {
     "symbol": "TCELL.IS",
@@ -33285,6 +33289,22 @@
     "stop": 87.7714,
     "target": 92.2071,
     "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 87.7714,
+    "exit_date": "2026-11-30",
+    "result_pct": -1.66,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "ASELS.IS",
+    "date": "2026-11-30",
+    "entry": 337.25,
+    "score": 83,
+    "rsi": 76.82,
+    "vol_ratio": 3.26,
+    "stop": 330.6071,
+    "target": 350.5357,
+    "setup_type": "TREND",
     "status": "open"
   }
 ]

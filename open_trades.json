@@ -36672,8 +36672,8 @@
     "exit_date": "2026-11-13",
     "result_pct": -1.54,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-13T14:26:44.948938+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "ASTOR.IS",
@@ -37417,24 +37417,48 @@
     "symbol": "KTLEV.IS",
     "date": "2026-11-27",
     "entry": 8.01,
-    "highest_price": 8.01,
+    "highest_price": 8.61,
     "stop": 7.5825,
     "target": 8.865,
-    "trailing_stop": null,
+    "trailing_stop": 8.4378,
     "score": 115,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 7.5825,
+    "exit_date": "2026-11-30",
+    "result_pct": -5.34,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-11-30T14:08:27.152063+03:00",
+    "cooldown_reason": "STOP"
   },
   {
     "symbol": "TCELL.IS",
     "date": "2026-11-27",
     "entry": 89.25,
-    "highest_price": 89.25,
+    "highest_price": 92.0,
     "stop": 87.7714,
     "target": 92.2071,
     "trailing_stop": null,
     "score": 70,
     "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 87.7714,
+    "exit_date": "2026-11-30",
+    "result_pct": -1.66,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-11-30T14:08:27.319587+03:00",
+    "cooldown_reason": "STOP"
+  },
+  {
+    "symbol": "ASELS.IS",
+    "date": "2026-11-30",
+    "entry": 337.25,
+    "highest_price": 337.25,
+    "stop": 330.6071,
+    "target": 350.5357,
+    "trailing_stop": null,
+    "score": 83,
+    "setup_type": "TREND",
     "status": "open"
   }
 ]
