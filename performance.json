@@ -33305,6 +33305,70 @@
     "stop": 330.6071,
     "target": 350.5357,
     "setup_type": "TREND",
+    "status": "closed",
+    "exit": 330.6071,
+    "exit_date": "2026-12-01",
+    "result_pct": -1.97,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "GENIL.IS",
+    "date": "2026-12-01",
+    "entry": 4.44,
+    "score": 80,
+    "rsi": 55.7,
+    "vol_ratio": 1.71,
+    "stop": 4.2996,
+    "target": 4.7207,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "ISMEN.IS",
+    "date": "2026-12-01",
+    "entry": 25.2,
+    "score": 70,
+    "rsi": 51.85,
+    "vol_ratio": 1.24,
+    "stop": 24.9171,
+    "target": 25.7657,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "PGSUS.IS",
+    "date": "2026-12-01",
+    "entry": 156.3,
+    "score": 78,
+    "rsi": 80.0,
+    "vol_ratio": 1.06,
+    "stop": 154.0929,
+    "target": 160.7143,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "REEDR.IS",
+    "date": "2026-12-01",
+    "entry": 2.22,
+    "score": 80,
+    "rsi": 73.68,
+    "vol_ratio": 6.79,
+    "stop": 2.16,
+    "target": 2.34,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "SKBNK.IS",
+    "date": "2026-12-01",
+    "entry": 3.29,
+    "score": 75,
+    "rsi": 65.22,
+    "vol_ratio": 1.92,
+    "stop": 3.2407,
+    "target": 3.3886,
+    "setup_type": "WEAK",
     "status": "open"
   }
 ]

@@ -31128,8 +31128,8 @@
     "exit_date": "2026-08-24",
     "result_pct": -1.09,
     "close_reason": "STOP",
-    "cooldown_until": "2026-08-24T12:12:07.753207+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "KCAER.IS",
@@ -33504,8 +33504,8 @@
     "exit_date": "2026-08-26",
     "result_pct": -2.78,
     "close_reason": "STOP",
-    "cooldown_until": "2026-08-26T14:46:51.290398+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "IEYHO.IS",
@@ -36942,8 +36942,8 @@
     "exit_date": "2026-11-13",
     "result_pct": -1.9,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-13T14:26:47.724541+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "SISE.IS",
@@ -36978,8 +36978,8 @@
     "exit_date": "2026-11-13",
     "result_pct": -4.37,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-13T14:26:48.099277+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "SMRTG.IS",
@@ -37356,8 +37356,8 @@
     "exit_date": "2026-11-23",
     "result_pct": -1.36,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-23T15:56:47.125574+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "AKSA.IS",
@@ -37453,12 +37453,78 @@
     "symbol": "ASELS.IS",
     "date": "2026-11-30",
     "entry": 337.25,
-    "highest_price": 337.25,
+    "highest_price": 342.0,
     "stop": 330.6071,
     "target": 350.5357,
     "trailing_stop": null,
     "score": 83,
     "setup_type": "TREND",
+    "status": "closed",
+    "exit": 330.6071,
+    "exit_date": "2026-12-01",
+    "result_pct": -1.97,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-12-01T16:00:21.642601+03:00",
+    "cooldown_reason": "STOP"
+  },
+  {
+    "symbol": "GENIL.IS",
+    "date": "2026-12-01",
+    "entry": 4.44,
+    "highest_price": 4.44,
+    "stop": 4.2996,
+    "target": 4.7207,
+    "trailing_stop": null,
+    "score": 80,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "ISMEN.IS",
+    "date": "2026-12-01",
+    "entry": 25.2,
+    "highest_price": 25.2,
+    "stop": 24.9171,
+    "target": 25.7657,
+    "trailing_stop": null,
+    "score": 70,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "PGSUS.IS",
+    "date": "2026-12-01",
+    "entry": 156.3,
+    "highest_price": 156.3,
+    "stop": 154.0929,
+    "target": 160.7143,
+    "trailing_stop": null,
+    "score": 78,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "REEDR.IS",
+    "date": "2026-12-01",
+    "entry": 2.22,
+    "highest_price": 2.22,
+    "stop": 2.16,
+    "target": 2.34,
+    "trailing_stop": null,
+    "score": 80,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "SKBNK.IS",
+    "date": "2026-12-01",
+    "entry": 3.29,
+    "highest_price": 3.29,
+    "stop": 3.2407,
+    "target": 3.3886,
+    "trailing_stop": null,
+    "score": 75,
+    "setup_type": "WEAK",
     "status": "open"
   }
 ]
