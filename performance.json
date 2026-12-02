@@ -33321,7 +33321,11 @@
     "stop": 4.2996,
     "target": 4.7207,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 4.2996,
+    "exit_date": "2026-12-02",
+    "result_pct": -3.16,
+    "close_reason": "STOP"
   },
   {
     "symbol": "ISMEN.IS",
@@ -33333,7 +33337,11 @@
     "stop": 24.9171,
     "target": 25.7657,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 24.9171,
+    "exit_date": "2026-12-02",
+    "result_pct": -1.12,
+    "close_reason": "STOP"
   },
   {
     "symbol": "PGSUS.IS",
@@ -33345,7 +33353,11 @@
     "stop": 154.0929,
     "target": 160.7143,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 154.0929,
+    "exit_date": "2026-12-02",
+    "result_pct": -1.41,
+    "close_reason": "STOP"
   },
   {
     "symbol": "REEDR.IS",
@@ -33357,7 +33369,11 @@
     "stop": 2.16,
     "target": 2.34,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 2.16,
+    "exit_date": "2026-12-02",
+    "result_pct": -2.7,
+    "close_reason": "STOP"
   },
   {
     "symbol": "SKBNK.IS",
@@ -33369,6 +33385,22 @@
     "stop": 3.2407,
     "target": 3.3886,
     "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 3.2407,
+    "exit_date": "2026-12-02",
+    "result_pct": -1.5,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "TUKAS.IS",
+    "date": "2026-12-02",
+    "entry": 1.87,
+    "score": 80,
+    "rsi": 72.73,
+    "vol_ratio": 1.04,
+    "stop": 1.8186,
+    "target": 1.9729,
+    "setup_type": "TREND",
     "status": "open"
   }
 ]
