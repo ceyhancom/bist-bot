@@ -35142,8 +35142,8 @@
     "exit_date": "2026-09-18",
     "result_pct": -3.55,
     "close_reason": "STOP",
-    "cooldown_until": "2026-09-18T13:36:22.864870+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "MPARK.IS",
@@ -36762,8 +36762,8 @@
     "exit_date": "2026-11-13",
     "result_pct": -1.58,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-13T14:26:45.932454+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "GARAN.IS",
@@ -37561,9 +37561,39 @@
     "symbol": "TUKAS.IS",
     "date": "2026-12-02",
     "entry": 1.87,
-    "highest_price": 1.87,
+    "highest_price": 1.92,
     "stop": 1.8186,
     "target": 1.9729,
+    "trailing_stop": null,
+    "score": 80,
+    "setup_type": "TREND",
+    "status": "closed",
+    "exit": 1.8186,
+    "exit_date": "2026-12-03",
+    "result_pct": -2.75,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-12-03T16:59:51.657373+03:00",
+    "cooldown_reason": "STOP"
+  },
+  {
+    "symbol": "ENERY.IS",
+    "date": "2026-12-03",
+    "entry": 15.07,
+    "highest_price": 15.07,
+    "stop": 14.9682,
+    "target": 15.2736,
+    "trailing_stop": null,
+    "score": 123,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "GUBRF.IS",
+    "date": "2026-12-03",
+    "entry": 287.75,
+    "highest_price": 287.75,
+    "stop": 282.5,
+    "target": 298.25,
     "trailing_stop": null,
     "score": 80,
     "setup_type": "TREND",

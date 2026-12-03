@@ -33401,6 +33401,34 @@
     "stop": 1.8186,
     "target": 1.9729,
     "setup_type": "TREND",
+    "status": "closed",
+    "exit": 1.8186,
+    "exit_date": "2026-12-03",
+    "result_pct": -2.75,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "ENERY.IS",
+    "date": "2026-12-03",
+    "entry": 15.07,
+    "score": 123,
+    "rsi": 76.19,
+    "vol_ratio": 2.22,
+    "stop": 14.9682,
+    "target": 15.2736,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "GUBRF.IS",
+    "date": "2026-12-03",
+    "entry": 287.75,
+    "score": 80,
+    "rsi": 36.36,
+    "vol_ratio": 1.34,
+    "stop": 282.5,
+    "target": 298.25,
+    "setup_type": "TREND",
     "status": "open"
   }
 ]
