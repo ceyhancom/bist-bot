@@ -33417,7 +33417,11 @@
     "stop": 14.9682,
     "target": 15.2736,
     "setup_type": "BREAKOUT",
-    "status": "open"
+    "status": "closed",
+    "exit": 14.9682,
+    "exit_date": "2026-12-04",
+    "result_pct": -0.68,
+    "close_reason": "STOP"
   },
   {
     "symbol": "GUBRF.IS",
@@ -33429,6 +33433,10 @@
     "stop": 282.5,
     "target": 298.25,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 282.5,
+    "exit_date": "2026-12-04",
+    "result_pct": -1.82,
+    "close_reason": "STOP"
   }
 ]

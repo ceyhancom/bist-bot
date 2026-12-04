@@ -37579,24 +37579,36 @@
     "symbol": "ENERY.IS",
     "date": "2026-12-03",
     "entry": 15.07,
-    "highest_price": 15.07,
+    "highest_price": 15.16,
     "stop": 14.9682,
     "target": 15.2736,
     "trailing_stop": null,
     "score": 123,
     "setup_type": "BREAKOUT",
-    "status": "open"
+    "status": "closed",
+    "exit": 14.9682,
+    "exit_date": "2026-12-04",
+    "result_pct": -0.68,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-12-04T12:03:45.557917+03:00",
+    "cooldown_reason": "STOP"
   },
   {
     "symbol": "GUBRF.IS",
     "date": "2026-12-03",
     "entry": 287.75,
-    "highest_price": 287.75,
+    "highest_price": 295.5,
     "stop": 282.5,
     "target": 298.25,
     "trailing_stop": null,
     "score": 80,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 282.5,
+    "exit_date": "2026-12-04",
+    "result_pct": -1.82,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-12-04T12:03:45.709909+03:00",
+    "cooldown_reason": "STOP"
   }
 ]
