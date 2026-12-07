@@ -37320,8 +37320,8 @@
     "exit_date": "2026-11-19",
     "result_pct": -1.79,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-19T17:40:46.884916+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "VAKBN.IS",
@@ -37610,5 +37610,17 @@
     "close_reason": "STOP",
     "cooldown_until": "2026-12-04T12:03:45.709909+03:00",
     "cooldown_reason": "STOP"
+  },
+  {
+    "symbol": "TOASO.IS",
+    "date": "2026-12-07",
+    "entry": 248.5,
+    "highest_price": 248.5,
+    "stop": 243.7964,
+    "target": 257.9071,
+    "trailing_stop": null,
+    "score": 80,
+    "setup_type": "WEAK",
+    "status": "open"
   }
 ]
