@@ -33449,6 +33449,46 @@
     "stop": 243.7964,
     "target": 257.9071,
     "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 243.7964,
+    "exit_date": "2026-12-08",
+    "result_pct": -1.89,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "ASELS.IS",
+    "date": "2026-12-08",
+    "entry": 333.0,
+    "score": 85,
+    "rsi": 54.29,
+    "vol_ratio": 5.35,
+    "stop": 328.7679,
+    "target": 341.4643,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "CIMSA.IS",
+    "date": "2026-12-08",
+    "entry": 38.48,
+    "score": 80,
+    "rsi": 61.34,
+    "vol_ratio": 1.64,
+    "stop": 38.0407,
+    "target": 39.3586,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "TURSG.IS",
+    "date": "2026-12-08",
+    "entry": 2.66,
+    "score": 80,
+    "rsi": 51.61,
+    "vol_ratio": 1.91,
+    "stop": 2.5936,
+    "target": 2.7929,
+    "setup_type": "WEAK",
     "status": "open"
   }
 ]

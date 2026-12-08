@@ -36006,8 +36006,8 @@
     "exit_date": "2026-10-15",
     "result_pct": -0.97,
     "close_reason": "STOP",
-    "cooldown_until": "2026-10-15T13:56:45.623728+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "TTKOM.IS",
@@ -37122,8 +37122,8 @@
     "exit_date": "2026-11-16",
     "result_pct": -2.0,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-16T10:50:42.429749+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "GESAN.IS",
@@ -37464,8 +37464,8 @@
     "exit_date": "2026-12-01",
     "result_pct": -1.97,
     "close_reason": "STOP",
-    "cooldown_until": "2026-12-01T16:00:21.642601+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "GENIL.IS",
@@ -37615,9 +37615,51 @@
     "symbol": "TOASO.IS",
     "date": "2026-12-07",
     "entry": 248.5,
-    "highest_price": 248.5,
+    "highest_price": 256.5,
     "stop": 243.7964,
     "target": 257.9071,
+    "trailing_stop": null,
+    "score": 80,
+    "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 243.7964,
+    "exit_date": "2026-12-08",
+    "result_pct": -1.89,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-12-08T16:08:06.174925+03:00",
+    "cooldown_reason": "STOP"
+  },
+  {
+    "symbol": "ASELS.IS",
+    "date": "2026-12-08",
+    "entry": 333.0,
+    "highest_price": 333.0,
+    "stop": 328.7679,
+    "target": 341.4643,
+    "trailing_stop": null,
+    "score": 85,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "CIMSA.IS",
+    "date": "2026-12-08",
+    "entry": 38.48,
+    "highest_price": 38.48,
+    "stop": 38.0407,
+    "target": 39.3586,
+    "trailing_stop": null,
+    "score": 80,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "TURSG.IS",
+    "date": "2026-12-08",
+    "entry": 2.66,
+    "highest_price": 2.66,
+    "stop": 2.5936,
+    "target": 2.7929,
     "trailing_stop": null,
     "score": 80,
     "setup_type": "WEAK",
