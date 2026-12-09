@@ -33465,7 +33465,11 @@
     "stop": 328.7679,
     "target": 341.4643,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 328.7679,
+    "exit_date": "2026-12-09",
+    "result_pct": -1.27,
+    "close_reason": "STOP"
   },
   {
     "symbol": "CIMSA.IS",
@@ -33477,7 +33481,11 @@
     "stop": 38.0407,
     "target": 39.3586,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 38.0407,
+    "exit_date": "2026-12-09",
+    "result_pct": -1.14,
+    "close_reason": "STOP"
   },
   {
     "symbol": "TURSG.IS",
@@ -33488,6 +33496,22 @@
     "vol_ratio": 1.91,
     "stop": 2.5936,
     "target": 2.7929,
+    "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 2.5936,
+    "exit_date": "2026-12-09",
+    "result_pct": -2.5,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "MAGEN.IS",
+    "date": "2026-12-09",
+    "entry": 3.13,
+    "score": 75,
+    "rsi": 64.04,
+    "vol_ratio": 3.72,
+    "stop": 2.9361,
+    "target": 3.5179,
     "setup_type": "WEAK",
     "status": "open"
   }
