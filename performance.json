@@ -33513,6 +33513,70 @@
     "stop": 2.9361,
     "target": 3.5179,
     "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 2.9361,
+    "exit_date": "2026-12-10",
+    "result_pct": -6.19,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "AKSA.IS",
+    "date": "2026-12-10",
+    "entry": 10.27,
+    "score": 80,
+    "rsi": 63.04,
+    "vol_ratio": 1.84,
+    "stop": 10.1468,
+    "target": 10.5164,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "ANSGR.IS",
+    "date": "2026-12-10",
+    "entry": 20.58,
+    "score": 80,
+    "rsi": 66.91,
+    "vol_ratio": 5.23,
+    "stop": 20.3186,
+    "target": 21.1029,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "CLEBI.IS",
+    "date": "2026-12-10",
+    "entry": 1143.0,
+    "score": 85,
+    "rsi": 60.32,
+    "vol_ratio": 2.27,
+    "stop": 1126.2857,
+    "target": 1176.4286,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "IEYHO.IS",
+    "date": "2026-12-10",
+    "entry": 8.95,
+    "score": 75,
+    "rsi": 63.96,
+    "vol_ratio": 2.46,
+    "stop": 8.5043,
+    "target": 9.8414,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "KTLEV.IS",
+    "date": "2026-12-10",
+    "entry": 13.68,
+    "score": 90,
+    "rsi": 72.49,
+    "vol_ratio": 8.52,
+    "stop": 12.9729,
+    "target": 15.0943,
+    "setup_type": "TREND",
     "status": "open"
   }
 ]

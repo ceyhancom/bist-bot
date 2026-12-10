@@ -34098,8 +34098,8 @@
     "exit_date": "2026-09-09",
     "result_pct": -0.6,
     "close_reason": "STOP",
-    "cooldown_until": "2026-09-09T10:27:43.247124+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "KCAER.IS",
@@ -36438,8 +36438,8 @@
     "exit_date": "2026-11-05",
     "result_pct": -1.44,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-05T15:17:14.238294+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "ENKAI.IS",
@@ -36528,8 +36528,8 @@
     "exit_date": "2026-11-06",
     "result_pct": -2.84,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-06T18:34:26.510316+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "TTRAK.IS",
@@ -37392,8 +37392,8 @@
     "exit_date": "2026-11-27",
     "result_pct": -4.24,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-27T19:00:18.609847+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "PETKM.IS",
@@ -37428,8 +37428,8 @@
     "exit_date": "2026-11-30",
     "result_pct": -5.34,
     "close_reason": "STOP",
-    "cooldown_until": "2026-11-30T14:08:27.152063+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "TCELL.IS",
@@ -37687,12 +37687,78 @@
     "symbol": "MAGEN.IS",
     "date": "2026-12-09",
     "entry": 3.13,
-    "highest_price": 3.13,
+    "highest_price": 3.25,
     "stop": 2.9361,
     "target": 3.5179,
     "trailing_stop": null,
     "score": 75,
     "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 2.9361,
+    "exit_date": "2026-12-10",
+    "result_pct": -6.19,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-12-10T15:11:23.013934+03:00",
+    "cooldown_reason": "STOP"
+  },
+  {
+    "symbol": "AKSA.IS",
+    "date": "2026-12-10",
+    "entry": 10.27,
+    "highest_price": 10.27,
+    "stop": 10.1468,
+    "target": 10.5164,
+    "trailing_stop": null,
+    "score": 80,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "ANSGR.IS",
+    "date": "2026-12-10",
+    "entry": 20.58,
+    "highest_price": 20.58,
+    "stop": 20.3186,
+    "target": 21.1029,
+    "trailing_stop": null,
+    "score": 80,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "CLEBI.IS",
+    "date": "2026-12-10",
+    "entry": 1143.0,
+    "highest_price": 1143.0,
+    "stop": 1126.2857,
+    "target": 1176.4286,
+    "trailing_stop": null,
+    "score": 85,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "IEYHO.IS",
+    "date": "2026-12-10",
+    "entry": 8.95,
+    "highest_price": 8.95,
+    "stop": 8.5043,
+    "target": 9.8414,
+    "trailing_stop": null,
+    "score": 75,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "KTLEV.IS",
+    "date": "2026-12-10",
+    "entry": 13.68,
+    "highest_price": 13.68,
+    "stop": 12.9729,
+    "target": 15.0943,
+    "trailing_stop": null,
+    "score": 90,
+    "setup_type": "TREND",
     "status": "open"
   }
 ]
