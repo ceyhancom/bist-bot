@@ -33529,7 +33529,11 @@
     "stop": 10.1468,
     "target": 10.5164,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 10.1468,
+    "exit_date": "2026-12-14",
+    "result_pct": -1.2,
+    "close_reason": "STOP"
   },
   {
     "symbol": "ANSGR.IS",
@@ -33541,7 +33545,11 @@
     "stop": 20.3186,
     "target": 21.1029,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 20.3186,
+    "exit_date": "2026-12-14",
+    "result_pct": -1.27,
+    "close_reason": "STOP"
   },
   {
     "symbol": "CLEBI.IS",
@@ -33553,7 +33561,11 @@
     "stop": 1126.2857,
     "target": 1176.4286,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 1126.2857,
+    "exit_date": "2026-12-14",
+    "result_pct": -1.46,
+    "close_reason": "STOP"
   },
   {
     "symbol": "IEYHO.IS",
@@ -33565,7 +33577,11 @@
     "stop": 8.5043,
     "target": 9.8414,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 8.5043,
+    "exit_date": "2026-12-14",
+    "result_pct": -4.98,
+    "close_reason": "STOP"
   },
   {
     "symbol": "KTLEV.IS",
@@ -33577,6 +33593,10 @@
     "stop": 12.9729,
     "target": 15.0943,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 12.9729,
+    "exit_date": "2026-12-14",
+    "result_pct": -5.17,
+    "close_reason": "STOP"
   }
 ]
