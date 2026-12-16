@@ -33598,5 +33598,29 @@
     "exit_date": "2026-12-14",
     "result_pct": -5.17,
     "close_reason": "STOP"
+  },
+  {
+    "symbol": "ALTNY.IS",
+    "date": "2026-12-16",
+    "entry": 11.04,
+    "score": 110,
+    "rsi": 67.52,
+    "vol_ratio": 1.65,
+    "stop": 10.6886,
+    "target": 11.7429,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "TTRAK.IS",
+    "date": "2026-12-16",
+    "entry": 325.5,
+    "score": 93,
+    "rsi": 75.91,
+    "vol_ratio": 11.11,
+    "stop": 319.3929,
+    "target": 337.7143,
+    "setup_type": "TREND",
+    "status": "open"
   }
 ]
