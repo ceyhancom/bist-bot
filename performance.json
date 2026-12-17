@@ -33609,7 +33609,11 @@
     "stop": 10.6886,
     "target": 11.7429,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 10.6886,
+    "exit_date": "2026-12-17",
+    "result_pct": -3.18,
+    "close_reason": "STOP"
   },
   {
     "symbol": "TTRAK.IS",
@@ -33621,6 +33625,10 @@
     "stop": 319.3929,
     "target": 337.7143,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 319.3929,
+    "exit_date": "2026-12-17",
+    "result_pct": -1.88,
+    "close_reason": "STOP"
   }
 ]
