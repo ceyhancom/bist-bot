@@ -34473,7 +34473,11 @@
     "stop": 1.4542,
     "target": 1.5615,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 1.4542,
+    "exit_date": "2026-12-23",
+    "result_pct": -2.4,
+    "close_reason": "STOP"
   },
   {
     "symbol": "SISE.IS",
@@ -34485,6 +34489,46 @@
     "stop": 30.63,
     "target": 32.16,
     "setup_type": "PULLBACK",
+    "status": "closed",
+    "exit": 30.63,
+    "exit_date": "2026-12-23",
+    "result_pct": -1.64,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "GRSEL.IS",
+    "date": "2026-12-23",
+    "entry": 212.7,
+    "score": 90,
+    "rsi": 53.22,
+    "vol_ratio": 1.17,
+    "stop": 209.4343,
+    "target": 219.2314,
+    "setup_type": "PULLBACK",
+    "status": "open"
+  },
+  {
+    "symbol": "ISMEN.IS",
+    "date": "2026-12-23",
+    "entry": 25.42,
+    "score": 90,
+    "rsi": 57.52,
+    "vol_ratio": 1.02,
+    "stop": 25.0051,
+    "target": 26.2497,
+    "setup_type": "PULLBACK",
+    "status": "open"
+  },
+  {
+    "symbol": "MIATK.IS",
+    "date": "2026-12-23",
+    "entry": 22.12,
+    "score": 70,
+    "rsi": 64.15,
+    "vol_ratio": 1.38,
+    "stop": 21.7193,
+    "target": 22.9214,
+    "setup_type": "WEAK",
     "status": "open"
   }
 ]

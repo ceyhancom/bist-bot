@@ -35772,8 +35772,8 @@
     "exit_date": "2026-10-07",
     "result_pct": -4.87,
     "close_reason": "STOP",
-    "cooldown_until": "2026-10-07T17:28:56.195015+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "TUKAS.IS",
@@ -37500,8 +37500,8 @@
     "exit_date": "2026-12-02",
     "result_pct": -1.12,
     "close_reason": "STOP",
-    "cooldown_until": "2026-12-02T14:43:58.973009+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "PGSUS.IS",
@@ -38400,8 +38400,8 @@
     "exit_date": "2026-12-22",
     "result_pct": -3.14,
     "close_reason": "STOP",
-    "cooldown_until": "2026-12-22T12:18:59.913085+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "KCAER.IS",
@@ -38767,24 +38767,72 @@
     "symbol": "HEKTS.IS",
     "date": "2026-12-23",
     "entry": 1.49,
-    "highest_price": 1.49,
+    "highest_price": 1.51,
     "stop": 1.4542,
     "target": 1.5615,
     "trailing_stop": null,
     "score": 93,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 1.4542,
+    "exit_date": "2026-12-23",
+    "result_pct": -2.4,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-12-23T19:19:58.666289+03:00",
+    "cooldown_reason": "STOP"
   },
   {
     "symbol": "SISE.IS",
     "date": "2026-12-23",
     "entry": 31.14,
-    "highest_price": 31.14,
+    "highest_price": 31.76,
     "stop": 30.63,
     "target": 32.16,
     "trailing_stop": null,
     "score": 93,
     "setup_type": "PULLBACK",
+    "status": "closed",
+    "exit": 30.63,
+    "exit_date": "2026-12-23",
+    "result_pct": -1.64,
+    "close_reason": "STOP",
+    "cooldown_until": "2026-12-23T19:19:58.836423+03:00",
+    "cooldown_reason": "STOP"
+  },
+  {
+    "symbol": "GRSEL.IS",
+    "date": "2026-12-23",
+    "entry": 212.7,
+    "highest_price": 212.7,
+    "stop": 209.4343,
+    "target": 219.2314,
+    "trailing_stop": null,
+    "score": 90,
+    "setup_type": "PULLBACK",
+    "status": "open"
+  },
+  {
+    "symbol": "ISMEN.IS",
+    "date": "2026-12-23",
+    "entry": 25.42,
+    "highest_price": 25.42,
+    "stop": 25.0051,
+    "target": 26.2497,
+    "trailing_stop": null,
+    "score": 90,
+    "setup_type": "PULLBACK",
+    "status": "open"
+  },
+  {
+    "symbol": "MIATK.IS",
+    "date": "2026-12-23",
+    "entry": 22.12,
+    "highest_price": 22.12,
+    "stop": 21.7193,
+    "target": 22.9214,
+    "trailing_stop": null,
+    "score": 70,
+    "setup_type": "WEAK",
     "status": "open"
   }
 ]
