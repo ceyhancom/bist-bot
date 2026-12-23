@@ -34345,7 +34345,11 @@
     "stop": 62.85,
     "target": 65.1,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 62.85,
+    "exit_date": "2026-12-23",
+    "result_pct": -1.18,
+    "close_reason": "STOP"
   },
   {
     "symbol": "ASELS.IS",
@@ -34357,7 +34361,11 @@
     "stop": 352.8929,
     "target": 366.7143,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 352.8929,
+    "exit_date": "2026-12-23",
+    "result_pct": -1.29,
+    "close_reason": "STOP"
   },
   {
     "symbol": "CLEBI.IS",
@@ -34369,7 +34377,11 @@
     "stop": 1266.2143,
     "target": 1355.5714,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 1266.2143,
+    "exit_date": "2026-12-23",
+    "result_pct": -2.3,
+    "close_reason": "STOP"
   },
   {
     "symbol": "DOHOL.IS",
@@ -34381,7 +34393,11 @@
     "stop": 17.6839,
     "target": 18.8121,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 17.6839,
+    "exit_date": "2026-12-23",
+    "result_pct": -2.08,
+    "close_reason": "STOP"
   },
   {
     "symbol": "HALKB.IS",
@@ -34393,7 +34409,11 @@
     "stop": 35.7736,
     "target": 38.4929,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 35.7736,
+    "exit_date": "2026-12-23",
+    "result_pct": -2.47,
+    "close_reason": "STOP"
   },
   {
     "symbol": "ISCTR.IS",
@@ -34405,7 +34425,11 @@
     "stop": 11.2671,
     "target": 11.7557,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 11.2671,
+    "exit_date": "2026-12-23",
+    "result_pct": -1.43,
+    "close_reason": "STOP"
   },
   {
     "symbol": "SKBNK.IS",
@@ -34417,7 +34441,11 @@
     "stop": 2.9523,
     "target": 3.1554,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 2.9523,
+    "exit_date": "2026-12-23",
+    "result_pct": -2.24,
+    "close_reason": "STOP"
   },
   {
     "symbol": "YEOTK.IS",
@@ -34429,6 +34457,34 @@
     "stop": 22.8979,
     "target": 24.5243,
     "setup_type": "TREND",
+    "status": "closed",
+    "exit": 22.8979,
+    "exit_date": "2026-12-23",
+    "result_pct": -2.31,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "HEKTS.IS",
+    "date": "2026-12-23",
+    "entry": 1.49,
+    "score": 93,
+    "rsi": 50.0,
+    "vol_ratio": 1.39,
+    "stop": 1.4542,
+    "target": 1.5615,
+    "setup_type": "PULLBACK",
+    "status": "open"
+  },
+  {
+    "symbol": "SISE.IS",
+    "date": "2026-12-23",
+    "entry": 31.14,
+    "score": 93,
+    "rsi": 45.54,
+    "vol_ratio": 1.35,
+    "stop": 30.63,
+    "target": 32.16,
+    "setup_type": "PULLBACK",
     "status": "open"
   }
 ]
