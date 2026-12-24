@@ -34553,7 +34553,11 @@
     "stop": 57.8142,
     "target": 61.6716,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 57.8142,
+    "exit_date": "2026-12-24",
+    "result_pct": -2.18,
+    "close_reason": "STOP"
   },
   {
     "symbol": "ANSGR.IS",
@@ -34565,7 +34569,11 @@
     "stop": 20.8643,
     "target": 22.1114,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 20.8643,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.95,
+    "close_reason": "STOP"
   },
   {
     "symbol": "BALSU.IS",
@@ -34577,7 +34585,11 @@
     "stop": 6.8846,
     "target": 7.8907,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 6.8846,
+    "exit_date": "2026-12-24",
+    "result_pct": -4.65,
+    "close_reason": "STOP"
   },
   {
     "symbol": "BIMAS.IS",
@@ -34589,7 +34601,11 @@
     "stop": 390.3143,
     "target": 399.1214,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 390.3143,
+    "exit_date": "2026-12-24",
+    "result_pct": -0.75,
+    "close_reason": "STOP"
   },
   {
     "symbol": "EREGL.IS",
@@ -34601,7 +34617,11 @@
     "stop": 30.6471,
     "target": 31.7657,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 30.6471,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.2,
+    "close_reason": "STOP"
   },
   {
     "symbol": "GARAN.IS",
@@ -34613,7 +34633,11 @@
     "stop": 140.04,
     "target": 143.82,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 140.04,
+    "exit_date": "2026-12-24",
+    "result_pct": -0.89,
+    "close_reason": "STOP"
   },
   {
     "symbol": "GENIL.IS",
@@ -34625,7 +34649,11 @@
     "stop": 4.0875,
     "target": 4.425,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 4.0875,
+    "exit_date": "2026-12-24",
+    "result_pct": -2.68,
+    "close_reason": "STOP"
   },
   {
     "symbol": "HALKB.IS",
@@ -34637,7 +34665,11 @@
     "stop": 37.3457,
     "target": 39.6086,
     "setup_type": "BREAKOUT",
-    "status": "open"
+    "status": "closed",
+    "exit": 37.3457,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.98,
+    "close_reason": "STOP"
   },
   {
     "symbol": "HEKTS.IS",
@@ -34649,7 +34681,11 @@
     "stop": 1.4426,
     "target": 1.5249,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 1.4426,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.86,
+    "close_reason": "STOP"
   },
   {
     "symbol": "KCAER.IS",
@@ -34661,7 +34697,11 @@
     "stop": 8.8436,
     "target": 9.4029,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 8.8436,
+    "exit_date": "2026-12-24",
+    "result_pct": -2.06,
+    "close_reason": "STOP"
   },
   {
     "symbol": "KRDMD.IS",
@@ -34673,7 +34713,11 @@
     "stop": 34.2371,
     "target": 35.6257,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 34.2371,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.33,
+    "close_reason": "STOP"
   },
   {
     "symbol": "MPARK.IS",
@@ -34685,7 +34729,11 @@
     "stop": 439.4018,
     "target": 456.1964,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 439.4018,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.26,
+    "close_reason": "STOP"
   },
   {
     "symbol": "PGSUS.IS",
@@ -34697,7 +34745,11 @@
     "stop": 166.5566,
     "target": 172.6868,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 166.5566,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.21,
+    "close_reason": "STOP"
   },
   {
     "symbol": "SISE.IS",
@@ -34709,7 +34761,11 @@
     "stop": 30.5126,
     "target": 31.6749,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 30.5126,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.25,
+    "close_reason": "STOP"
   },
   {
     "symbol": "SKBNK.IS",
@@ -34721,7 +34777,11 @@
     "stop": 2.9835,
     "target": 3.1831,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 2.9835,
+    "exit_date": "2026-12-24",
+    "result_pct": -2.18,
+    "close_reason": "STOP"
   },
   {
     "symbol": "ULKER.IS",
@@ -34733,7 +34793,11 @@
     "stop": 55.2911,
     "target": 57.7179,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 55.2911,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.44,
+    "close_reason": "STOP"
   },
   {
     "symbol": "VAKBN.IS",
@@ -34745,7 +34809,11 @@
     "stop": 26.2121,
     "target": 27.5557,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 26.2121,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.68,
+    "close_reason": "STOP"
   },
   {
     "symbol": "YKBNK.IS",
@@ -34757,6 +34825,46 @@
     "stop": 32.22,
     "target": 33.84,
     "setup_type": "BREAKOUT",
+    "status": "closed",
+    "exit": 32.22,
+    "exit_date": "2026-12-24",
+    "result_pct": -1.65,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "CWENE.IS",
+    "date": "2026-12-24",
+    "entry": 14.5,
+    "score": 80,
+    "rsi": 67.1,
+    "vol_ratio": 2.27,
+    "stop": 14.2086,
+    "target": 15.0829,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "GRSEL.IS",
+    "date": "2026-12-24",
+    "entry": 218.3,
+    "score": 90,
+    "rsi": 65.33,
+    "vol_ratio": 1.23,
+    "stop": 215.0214,
+    "target": 224.8571,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "TCELL.IS",
+    "date": "2026-12-24",
+    "entry": 81.45,
+    "score": 70,
+    "rsi": 54.93,
+    "vol_ratio": 1.21,
+    "stop": 80.6625,
+    "target": 83.025,
+    "setup_type": "WEAK",
     "status": "open"
   }
 ]
