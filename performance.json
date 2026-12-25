@@ -34841,7 +34841,11 @@
     "stop": 14.2086,
     "target": 15.0829,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 14.2086,
+    "exit_date": "2026-12-25",
+    "result_pct": -2.01,
+    "close_reason": "STOP"
   },
   {
     "symbol": "GRSEL.IS",
@@ -34853,7 +34857,11 @@
     "stop": 215.0214,
     "target": 224.8571,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 215.0214,
+    "exit_date": "2026-12-25",
+    "result_pct": -1.5,
+    "close_reason": "STOP"
   },
   {
     "symbol": "TCELL.IS",
@@ -34865,6 +34873,46 @@
     "stop": 80.6625,
     "target": 83.025,
     "setup_type": "WEAK",
+    "status": "closed",
+    "exit": 80.6625,
+    "exit_date": "2026-12-25",
+    "result_pct": -0.97,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "GENIL.IS",
+    "date": "2026-12-25",
+    "entry": 4.68,
+    "score": 108,
+    "rsi": 78.64,
+    "vol_ratio": 2.93,
+    "stop": 4.5161,
+    "target": 5.0079,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "MPARK.IS",
+    "date": "2026-12-25",
+    "entry": 447.0,
+    "score": 80,
+    "rsi": 56.3,
+    "vol_ratio": 1.95,
+    "stop": 440.4643,
+    "target": 460.0714,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "YEOTK.IS",
+    "date": "2026-12-25",
+    "entry": 24.2,
+    "score": 93,
+    "rsi": 76.76,
+    "vol_ratio": 1.32,
+    "stop": 23.6236,
+    "target": 25.3529,
+    "setup_type": "BREAKOUT",
     "status": "open"
   }
 ]
