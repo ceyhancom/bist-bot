@@ -34889,7 +34889,11 @@
     "stop": 4.5161,
     "target": 5.0079,
     "setup_type": "BREAKOUT",
-    "status": "open"
+    "status": "closed",
+    "exit": 4.5161,
+    "exit_date": "2026-12-25",
+    "result_pct": -3.5,
+    "close_reason": "STOP"
   },
   {
     "symbol": "MPARK.IS",
@@ -34901,7 +34905,11 @@
     "stop": 440.4643,
     "target": 460.0714,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 440.4643,
+    "exit_date": "2026-12-25",
+    "result_pct": -1.46,
+    "close_reason": "STOP"
   },
   {
     "symbol": "YEOTK.IS",
@@ -34913,6 +34921,34 @@
     "stop": 23.6236,
     "target": 25.3529,
     "setup_type": "BREAKOUT",
+    "status": "closed",
+    "exit": 23.6236,
+    "exit_date": "2026-12-25",
+    "result_pct": -2.38,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "PASEU.IS",
+    "date": "2026-12-25",
+    "entry": 21.28,
+    "score": 80,
+    "rsi": 57.52,
+    "vol_ratio": 1.58,
+    "stop": 20.5643,
+    "target": 22.7114,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "SISE.IS",
+    "date": "2026-12-25",
+    "entry": 31.48,
+    "score": 100,
+    "rsi": 70.18,
+    "vol_ratio": 1.22,
+    "stop": 31.2143,
+    "target": 32.0114,
+    "setup_type": "TREND",
     "status": "open"
   }
 ]
