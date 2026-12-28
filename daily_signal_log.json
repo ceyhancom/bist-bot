@@ -1,1643 +1,933 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "signals": {
     "AEFES.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 14.27,
-        "score": 5,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 14.32,
-        "score": 28,
+        "price": 13.96,
+        "score": -10,
         "setup_type": "WEAK"
       }
     ],
     "AGHOL.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 22.88,
-        "score": 45,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 22.8,
-        "score": -15,
+        "price": 22.66,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "AKBNK.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 59.1,
-        "score": 75,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 58.95,
-        "score": 63,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 58.2,
+        "score": -2,
+        "setup_type": "WEAK"
       }
     ],
     "AKSA.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 9.44,
-        "score": -25,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 9.51,
-        "score": -10,
-        "setup_type": "WEAK"
+        "time": "28.12.2026 17:43",
+        "signal": "🟡 TAKİP",
+        "signal_key": "takip",
+        "price": 9.89,
+        "score": 55,
+        "setup_type": "TREND"
       }
     ],
     "AKSEN.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 60.7,
-        "score": -20,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 61.5,
-        "score": 35,
+        "price": 61.4,
+        "score": -10,
         "setup_type": "WEAK"
       }
     ],
     "ALARK.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
         "price": 105.3,
         "score": -10,
         "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 105.6,
-        "score": 35,
-        "setup_type": "WEAK"
       }
     ],
     "ALTNY.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 11.15,
-        "score": 53,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 11.81,
-        "score": 65,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔥 ÇOK GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 11.88,
+        "score": 100,
+        "setup_type": "PULLBACK"
       }
     ],
     "ANSGR.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🟡 TAKİP",
         "signal_key": "takip",
-        "price": 21.38,
+        "price": 22.3,
         "score": 65,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 22.26,
-        "score": 63,
         "setup_type": "TREND"
       }
     ],
     "ARCLK.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 55.5,
-        "score": 0,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 55.4,
-        "score": -20,
+        "price": 55.45,
+        "score": -10,
         "setup_type": "WEAK"
       }
     ],
     "ASELS.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 364.5,
-        "score": 70,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 363.75,
-        "score": 48,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🟢 GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 365.75,
+        "score": 80,
+        "setup_type": "PULLBACK"
       }
     ],
     "ASTOR.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 129.5,
-        "score": -10,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 127.4,
-        "score": -45,
+        "price": 140.3,
+        "score": 10,
         "setup_type": "WEAK"
       }
     ],
     "BALSU.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🟡 TAKİP",
         "signal_key": "takip",
-        "price": 7.54,
-        "score": 80,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 7.55,
-        "score": 80,
+        "price": 7.63,
+        "score": 75,
         "setup_type": "TREND"
       }
     ],
     "BIMAS.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 394.25,
-        "score": 63,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 393.25,
-        "score": 80,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 389.25,
+        "score": 18,
+        "setup_type": "WEAK"
       }
     ],
     "BRSAN.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 671.5,
-        "score": -20,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 676.5,
-        "score": 45,
+        "price": 686.5,
+        "score": 30,
         "setup_type": "WEAK"
       }
     ],
     "BRYAT.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1119.0,
-        "score": -17,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 1118.0,
-        "score": -20,
+        "price": 1112.0,
+        "score": 5,
         "setup_type": "WEAK"
       }
     ],
     "BTCIM.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 1.61,
-        "score": 40,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1.59,
-        "score": -45,
-        "setup_type": "WEAK"
+        "price": 1.48,
+        "score": -25,
+        "setup_type": "BREAKDOWN"
       }
     ],
     "CANTE.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 0.78,
-        "score": 28,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 0.78,
-        "score": 35,
+        "price": 0.76,
+        "score": -5,
         "setup_type": "WEAK"
       }
     ],
     "CCOLA.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 76.55,
-        "score": -25,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 76.45,
+        "price": 76.35,
         "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "CIMSA.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 37.82,
-        "score": -35,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 37.6,
-        "score": -35,
-        "setup_type": "WEAK"
+        "price": 36.68,
+        "score": -40,
+        "setup_type": "BREAKDOWN"
       }
     ],
     "CLEBI.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1225.0,
-        "score": -35,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 1199.0,
-        "score": -25,
+        "price": 1202.0,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "CWENE.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 14.58,
-        "score": 40,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 14.48,
-        "score": 45,
-        "setup_type": "WEAK"
+        "time": "28.12.2026 17:43",
+        "signal": "🔥 ÇOK GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 14.72,
+        "score": 100,
+        "setup_type": "PULLBACK"
       }
     ],
     "DOAS.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 97.65,
-        "score": -12,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 95.0,
-        "score": -45,
+        "price": 93.2,
+        "score": 5,
         "setup_type": "WEAK"
       }
     ],
     "DOHOL.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 18.39,
-        "score": 80,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 18.76,
-        "score": 68,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔥 ÇOK GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 18.63,
+        "score": 125,
+        "setup_type": "PULLBACK"
       }
     ],
     "DSTKF.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 102.3,
-        "score": 15,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 99.1,
-        "score": -17,
+        "price": 105.5,
+        "score": 35,
         "setup_type": "WEAK"
       }
     ],
     "EGEEN.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 3905.0,
-        "score": 45,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 3832.5,
-        "score": -45,
+        "price": 3827.5,
+        "score": -17,
         "setup_type": "WEAK"
       }
     ],
     "EKGYO.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 14.58,
-        "score": -27,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 14.54,
-        "score": -35,
+        "time": "28.12.2026 17:43",
+        "signal": "🔥 ÇOK GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 14.79,
+        "score": 85,
         "setup_type": "WEAK"
       }
     ],
     "ENERY.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 15.91,
-        "score": -50,
-        "setup_type": "BREAKDOWN"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 16.96,
-        "score": 45,
+        "time": "28.12.2026 17:43",
+        "signal": "🟡 TAKİP",
+        "signal_key": "takip",
+        "price": 17.12,
+        "score": 95,
         "setup_type": "TREND"
       }
     ],
     "ENJSA.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 105.2,
-        "score": 80,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
         "price": 104.8,
-        "score": -2,
+        "score": 13,
         "setup_type": "WEAK"
       }
     ],
     "ENKAI.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 79.1,
-        "score": 80,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 78.8,
-        "score": 45,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 78.2,
+        "score": -12,
+        "setup_type": "WEAK"
       }
     ],
     "EREGL.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 31.62,
-        "score": 65,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 31.14,
-        "score": 48,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 30.92,
+        "score": 8,
+        "setup_type": "WEAK"
       }
     ],
     "EUPWR.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 26.58,
-        "score": -35,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 26.58,
-        "score": -27,
+        "price": 26.94,
+        "score": -2,
         "setup_type": "WEAK"
       }
     ],
     "FROTO.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 60.85,
-        "score": -25,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 60.55,
-        "score": -45,
+        "price": 60.0,
+        "score": -2,
         "setup_type": "WEAK"
       }
     ],
     "GARAN.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 141.1,
-        "score": 90,
-        "setup_type": "PULLBACK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 140.0,
-        "score": -35,
+        "price": 138.5,
+        "score": -45,
         "setup_type": "WEAK"
       }
     ],
     "GENIL.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔥 ÇOK GÜÇLÜ AL",
         "signal_key": "al",
-        "price": 4.68,
-        "score": 108,
-        "setup_type": "BREAKOUT"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 4.77,
-        "score": 45,
-        "setup_type": "TREND"
+        "price": 4.74,
+        "score": 110,
+        "setup_type": "PULLBACK"
       }
     ],
     "GESAN.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 25.32,
-        "score": 35,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 25.08,
-        "score": -17,
+        "price": 25.3,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "GRSEL.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🟡 TAKİP",
         "signal_key": "takip",
-        "price": 217.6,
-        "score": 65,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 219.1,
+        "price": 222.3,
         "score": 70,
         "setup_type": "TREND"
       }
     ],
     "GUBRF.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 261.25,
-        "score": -12,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 258.5,
-        "score": -45,
+        "price": 258.25,
+        "score": -2,
         "setup_type": "WEAK"
       }
     ],
     "HALKB.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🟡 TAKİP",
         "signal_key": "takip",
-        "price": 38.58,
-        "score": 63,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 38.94,
-        "score": 75,
-        "setup_type": "TREND"
+        "price": 39.3,
+        "score": 80,
+        "setup_type": "PULLBACK"
       }
     ],
     "HEKTS.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 1.48,
-        "score": 80,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1.46,
-        "score": -12,
+        "price": 1.42,
+        "score": 0,
         "setup_type": "WEAK"
       }
     ],
     "IEYHO.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 7.06,
-        "score": -17,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 6.75,
-        "score": -45,
+        "price": 6.88,
+        "score": -10,
         "setup_type": "WEAK"
       }
     ],
     "ISCTR.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🟡 TAKİP",
         "signal_key": "takip",
-        "price": 13.36,
-        "score": 115,
-        "setup_type": "BREAKOUT"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 13.5,
-        "score": 55,
-        "setup_type": "TREND"
+        "price": 13.68,
+        "score": 80,
+        "setup_type": "PULLBACK"
       }
     ],
     "ISMEN.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 25.38,
-        "score": -27,
+        "price": 25.4,
+        "score": -10,
         "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 25.58,
-        "score": 80,
-        "setup_type": "TREND"
       }
     ],
     "KCAER.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🟡 TAKİP",
         "signal_key": "takip",
-        "price": 9.87,
-        "score": 60,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 9.87,
-        "score": 35,
+        "price": 10.07,
+        "score": 65,
         "setup_type": "TREND"
       }
     ],
     "KCHOL.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 180.8,
-        "score": 45,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 179.9,
-        "score": -35,
+        "price": 177.8,
+        "score": 0,
         "setup_type": "WEAK"
       }
     ],
     "KLRHO.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 7.92,
-        "score": 40,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 7.86,
-        "score": 20,
-        "setup_type": "WEAK"
+        "price": 7.62,
+        "score": -65,
+        "setup_type": "BREAKDOWN"
       }
     ],
     "KONTR.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1.68,
-        "score": -20,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 1.68,
-        "score": -30,
-        "setup_type": "WEAK"
+        "price": 1.6,
+        "score": -60,
+        "setup_type": "BREAKDOWN"
       }
     ],
     "KRDMD.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 33.76,
-        "score": -25,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 32.18,
-        "score": -35,
+        "price": 31.64,
+        "score": -45,
         "setup_type": "WEAK"
       }
     ],
     "KTLEV.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 12.1,
-        "score": 45,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 11.69,
-        "score": 60,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 10.41,
+        "score": -40,
+        "setup_type": "BREAKDOWN"
       }
     ],
     "KUYAS.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 7.72,
-        "score": 5,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 7.47,
-        "score": -45,
+        "time": "28.12.2026 17:43",
+        "signal": "⚪ BEKLE",
+        "signal_key": "none",
+        "price": 7.84,
+        "score": 45,
         "setup_type": "WEAK"
       }
     ],
     "MAGEN.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1.82,
-        "score": 5,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 1.89,
-        "score": 35,
+        "price": 1.73,
+        "score": 15,
         "setup_type": "WEAK"
       }
     ],
     "MAVI.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 25.12,
-        "score": -10,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 24.9,
-        "score": -35,
+        "price": 24.92,
+        "score": 8,
         "setup_type": "WEAK"
       }
     ],
     "MGROS.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 405.75,
-        "score": -12,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 403.0,
-        "score": -25,
+        "price": 398.25,
+        "score": -20,
         "setup_type": "WEAK"
       }
     ],
     "MIATK.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
         "price": 21.68,
         "score": -27,
         "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 21.76,
-        "score": -20,
-        "setup_type": "WEAK"
       }
     ],
     "MPARK.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟢 GÜÇLÜ AL",
-        "signal_key": "al",
-        "price": 447.0,
-        "score": 80,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "⚪ BEKLE",
         "signal_key": "none",
-        "price": 450.0,
-        "score": 50,
+        "price": 451.75,
+        "score": 38,
         "setup_type": "TREND"
       }
     ],
     "OBAMS.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 3.11,
-        "score": 85,
-        "setup_type": "BREAKOUT"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 3.15,
-        "score": 55,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 3.09,
+        "score": -2,
+        "setup_type": "WEAK"
       }
     ],
     "ODAS.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 3.26,
-        "score": 45,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 3.27,
-        "score": 18,
+        "price": 3.24,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "OTKAR.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 291.25,
-        "score": -10,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 287.5,
-        "score": -45,
+        "price": 283.0,
+        "score": -35,
         "setup_type": "WEAK"
       }
     ],
     "OYAKC.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 16.32,
-        "score": -35,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 16.25,
-        "score": -20,
-        "setup_type": "WEAK"
+        "price": 15.91,
+        "score": -40,
+        "setup_type": "BREAKDOWN"
       }
     ],
     "PASEU.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 21.52,
-        "score": 30,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟢 GÜÇLÜ AL",
-        "signal_key": "al",
-        "price": 21.28,
-        "score": 80,
+        "time": "28.12.2026 17:43",
+        "signal": "🟡 TAKİP",
+        "signal_key": "takip",
+        "price": 22.3,
+        "score": 75,
         "setup_type": "WEAK"
       }
     ],
     "PETKM.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 14.82,
-        "score": 70,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 14.92,
-        "score": 80,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 14.73,
+        "score": -12,
+        "setup_type": "WEAK"
       }
     ],
     "PGSUS.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 166.0,
-        "score": -20,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 163.6,
-        "score": -25,
+        "price": 162.2,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "RALYH.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 3.85,
-        "score": -20,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 3.8,
-        "score": -2,
+        "price": 4.0,
+        "score": 35,
         "setup_type": "WEAK"
       }
     ],
     "REEDR.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 1.76,
-        "score": -27,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
         "price": 1.75,
-        "score": -35,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "SAHOL.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 75.0,
-        "score": 65,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 74.6,
-        "score": 53,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 72.85,
+        "score": -30,
+        "setup_type": "WEAK"
       }
     ],
     "SASA.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1.28,
-        "score": 30,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 1.26,
-        "score": 0,
+        "price": 1.23,
+        "score": -45,
         "setup_type": "WEAK"
       }
     ],
     "SISE.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 30.94,
-        "score": 63,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔥 ÇOK GÜÇLÜ AL",
-        "signal_key": "al",
-        "price": 31.48,
-        "score": 100,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔴 SAT / UZAK DUR",
+        "signal_key": "sat",
+        "price": 30.82,
+        "score": 5,
+        "setup_type": "WEAK"
       }
     ],
     "SKBNK.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 3.05,
-        "score": 75,
+        "time": "28.12.2026 17:43",
+        "signal": "🔥 ÇOK GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 3.08,
+        "score": 120,
         "setup_type": "PULLBACK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 3.04,
-        "score": 63,
-        "setup_type": "TREND"
       }
     ],
     "SMRTG.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 3.4,
-        "score": 55,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 3.34,
-        "score": -27,
-        "setup_type": "WEAK"
+        "time": "28.12.2026 17:43",
+        "signal": "🟢 GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 3.44,
+        "score": 75,
+        "setup_type": "PULLBACK"
       }
     ],
     "SOKM.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 35.6,
-        "score": 20,
+        "price": 35.12,
+        "score": -45,
         "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 36.06,
-        "score": 55,
-        "setup_type": "TREND"
       }
     ],
     "TABGD.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 165.0,
-        "score": -27,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 167.8,
-        "score": 70,
+        "time": "28.12.2026 17:43",
+        "signal": "⚪ BEKLE",
+        "signal_key": "none",
+        "price": 168.2,
+        "score": 45,
         "setup_type": "TREND"
       }
     ],
     "TAVHL.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 283.25,
-        "score": 28,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 283.0,
-        "score": 0,
-        "setup_type": "WEAK"
+        "price": 273.5,
+        "score": -35,
+        "setup_type": "BREAKDOWN"
       }
     ],
     "TCELL.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 81.35,
-        "score": 35,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 80.4,
-        "score": -25,
+        "price": 80.3,
+        "score": 8,
         "setup_type": "WEAK"
       }
     ],
     "THYAO.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 339.25,
-        "score": 38,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 336.75,
-        "score": -17,
+        "price": 333.0,
+        "score": -30,
         "setup_type": "WEAK"
       }
     ],
     "TKFEN.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 178.5,
-        "score": 35,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 176.1,
-        "score": -35,
+        "price": 171.3,
+        "score": -10,
         "setup_type": "WEAK"
       }
     ],
     "TOASO.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 290.0,
-        "score": -45,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 286.5,
-        "score": -35,
+        "price": 287.75,
+        "score": 25,
         "setup_type": "WEAK"
       }
     ],
     "TSKB.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🟡 TAKİP",
         "signal_key": "takip",
         "price": 8.67,
-        "score": 65,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 8.67,
-        "score": 53,
+        "score": 60,
         "setup_type": "TREND"
       }
     ],
     "TTKOM.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 41.08,
-        "score": 40,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 40.7,
-        "score": -35,
+        "price": 40.44,
+        "score": -2,
         "setup_type": "WEAK"
       }
     ],
     "TTRAK.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 344.75,
-        "score": -35,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 341.5,
-        "score": -45,
+        "price": 340.0,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "TUKAS.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1.75,
-        "score": 15,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 1.73,
-        "score": -45,
+        "price": 1.72,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "TUPRS.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 348.25,
-        "score": 0,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 346.5,
-        "score": -2,
-        "setup_type": "WEAK"
+        "time": "28.12.2026 17:43",
+        "signal": "🔥 ÇOK GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 351.25,
+        "score": 100,
+        "setup_type": "TREND"
       }
     ],
     "TUREX.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 4.0,
-        "score": 45,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 3.95,
-        "score": -45,
+        "price": 3.96,
+        "score": 23,
         "setup_type": "WEAK"
       }
     ],
     "TURSG.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 2.62,
-        "score": 20,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 2.56,
-        "score": -27,
+        "price": 2.53,
+        "score": -30,
         "setup_type": "WEAK"
       }
     ],
     "ULKER.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 56.6,
-        "score": 40,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 56.9,
-        "score": 28,
-        "setup_type": "WEAK"
+        "time": "28.12.2026 17:43",
+        "signal": "🟡 TAKİP",
+        "signal_key": "takip",
+        "price": 57.15,
+        "score": 60,
+        "setup_type": "PULLBACK"
       }
     ],
     "VAKBN.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 26.9,
-        "score": 40,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 26.62,
-        "score": -35,
+        "price": 26.58,
+        "score": -27,
         "setup_type": "WEAK"
       }
     ],
     "VESTL.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 10.49,
-        "score": -2,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 10.74,
-        "score": 45,
+        "price": 11.1,
+        "score": 30,
         "setup_type": "WEAK"
       }
     ],
     "YEOTK.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🔥 ÇOK GÜÇLÜ AL",
-        "signal_key": "al",
-        "price": 24.2,
-        "score": 93,
-        "setup_type": "BREAKOUT"
-      },
-      {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🟡 TAKİP",
         "signal_key": "takip",
-        "price": 23.68,
-        "score": 65,
-        "setup_type": "TREND"
+        "price": 24.26,
+        "score": 80,
+        "setup_type": "PULLBACK"
       }
     ],
     "YKBNK.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 33.0,
-        "score": 63,
-        "setup_type": "TREND"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🟡 TAKİP",
-        "signal_key": "takip",
-        "price": 33.02,
-        "score": 80,
-        "setup_type": "TREND"
+        "time": "28.12.2026 17:43",
+        "signal": "🔥 ÇOK GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 33.16,
+        "score": 115,
+        "setup_type": "PULLBACK"
       }
     ],
     "ZOREN.IS": [
       {
-        "time": "25.12.2026 10:28",
-        "signal": "⚪ BEKLE",
-        "signal_key": "none",
-        "price": 1.13,
-        "score": 45,
-        "setup_type": "WEAK"
-      },
+        "time": "28.12.2026 17:43",
+        "signal": "🔥 ÇOK GÜÇLÜ AL",
+        "signal_key": "al",
+        "price": 1.17,
+        "score": 100,
+        "setup_type": "PULLBACK"
+      }
+    ],
+    "DESPC.IS": [
       {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 1.15,
-        "score": 18,
+        "price": 16.23,
+        "score": -45,
         "setup_type": "WEAK"
       }
     ],
     "EMPAE.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 29.1,
-        "score": 30,
+        "price": 28.74,
+        "score": -20,
         "setup_type": "WEAK"
       }
     ],
     "GWIND.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 16.64,
-        "score": -50,
-        "setup_type": "BREAKDOWN"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 16.36,
+        "price": 16.21,
         "score": -45,
         "setup_type": "WEAK"
       }
     ],
     "ISKPL.IS": [
       {
-        "time": "25.12.2026 10:28",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 2.39,
-        "score": 30,
-        "setup_type": "WEAK"
-      },
-      {
-        "time": "25.12.2026 18:05",
-        "signal": "🔴 SAT / UZAK DUR",
-        "signal_key": "sat",
-        "price": 2.37,
-        "score": 18,
+        "price": 2.33,
+        "score": -35,
         "setup_type": "WEAK"
       }
     ],
-    "DESPC.IS": [
+    "MRGYO.IS": [
       {
-        "time": "25.12.2026 18:05",
+        "time": "28.12.2026 17:43",
         "signal": "🔴 SAT / UZAK DUR",
         "signal_key": "sat",
-        "price": 16.8,
-        "score": -2,
+        "price": 0.79,
+        "score": -45,
         "setup_type": "WEAK"
       }
     ]
