@@ -34969,7 +34969,11 @@
     "stop": 11.4067,
     "target": 12.8265,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 11.4067,
+    "exit_date": "2026-12-29",
+    "result_pct": -3.98,
+    "close_reason": "STOP"
   },
   {
     "symbol": "ASELS.IS",
@@ -34981,7 +34985,11 @@
     "stop": 361.7193,
     "target": 373.8114,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 361.7193,
+    "exit_date": "2026-12-29",
+    "result_pct": -1.1,
+    "close_reason": "STOP"
   },
   {
     "symbol": "CWENE.IS",
@@ -34993,7 +35001,11 @@
     "stop": 14.3137,
     "target": 15.5326,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 14.3137,
+    "exit_date": "2026-12-29",
+    "result_pct": -2.76,
+    "close_reason": "STOP"
   },
   {
     "symbol": "DOHOL.IS",
@@ -35005,7 +35017,11 @@
     "stop": 18.2306,
     "target": 19.4288,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 18.2306,
+    "exit_date": "2026-12-29",
+    "result_pct": -2.14,
+    "close_reason": "STOP"
   },
   {
     "symbol": "EKGYO.IS",
@@ -35017,7 +35033,11 @@
     "stop": 14.6068,
     "target": 15.1564,
     "setup_type": "WEAK",
-    "status": "open"
+    "status": "closed",
+    "exit": 14.6068,
+    "exit_date": "2026-12-29",
+    "result_pct": -1.24,
+    "close_reason": "STOP"
   },
   {
     "symbol": "GENIL.IS",
@@ -35029,7 +35049,11 @@
     "stop": 4.5005,
     "target": 5.2189,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 4.5005,
+    "exit_date": "2026-12-29",
+    "result_pct": -5.05,
+    "close_reason": "STOP"
   },
   {
     "symbol": "SKBNK.IS",
@@ -35041,7 +35065,11 @@
     "stop": 3.0244,
     "target": 3.1912,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 3.0244,
+    "exit_date": "2026-12-29",
+    "result_pct": -1.81,
+    "close_reason": "STOP"
   },
   {
     "symbol": "SMRTG.IS",
@@ -35053,7 +35081,11 @@
     "stop": 3.3706,
     "target": 3.5789,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 3.3706,
+    "exit_date": "2026-12-29",
+    "result_pct": -2.02,
+    "close_reason": "STOP"
   },
   {
     "symbol": "TUPRS.IS",
@@ -35065,7 +35097,11 @@
     "stop": 348.2232,
     "target": 357.3036,
     "setup_type": "TREND",
-    "status": "open"
+    "status": "closed",
+    "exit": 348.2232,
+    "exit_date": "2026-12-29",
+    "result_pct": -0.86,
+    "close_reason": "STOP"
   },
   {
     "symbol": "YKBNK.IS",
@@ -35077,7 +35113,11 @@
     "stop": 32.4546,
     "target": 34.5708,
     "setup_type": "PULLBACK",
-    "status": "open"
+    "status": "closed",
+    "exit": 32.4546,
+    "exit_date": "2026-12-29",
+    "result_pct": -2.13,
+    "close_reason": "STOP"
   },
   {
     "symbol": "ZOREN.IS",
@@ -35089,6 +35129,346 @@
     "stop": 1.1323,
     "target": 1.2454,
     "setup_type": "PULLBACK",
+    "status": "closed",
+    "exit": 1.1323,
+    "exit_date": "2026-12-29",
+    "result_pct": -3.22,
+    "close_reason": "STOP"
+  },
+  {
+    "symbol": "AGHOL.IS",
+    "date": "2026-12-29",
+    "entry": 23.46,
+    "score": 70,
+    "rsi": 73.85,
+    "vol_ratio": 1.18,
+    "stop": 23.1621,
+    "target": 24.0557,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "AKBNK.IS",
+    "date": "2026-12-29",
+    "entry": 59.35,
+    "score": 125,
+    "rsi": 58.62,
+    "vol_ratio": 1.62,
+    "stop": 58.6181,
+    "target": 60.8139,
+    "setup_type": "PULLBACK",
+    "status": "open"
+  },
+  {
+    "symbol": "AKSEN.IS",
+    "date": "2026-12-29",
+    "entry": 62.85,
+    "score": 100,
+    "rsi": 60.0,
+    "vol_ratio": 1.05,
+    "stop": 61.92,
+    "target": 64.71,
+    "setup_type": "PULLBACK",
+    "status": "open"
+  },
+  {
+    "symbol": "ASTOR.IS",
+    "date": "2026-12-29",
+    "entry": 142.5,
+    "score": 75,
+    "rsi": 59.82,
+    "vol_ratio": 1.18,
+    "stop": 139.3821,
+    "target": 148.7357,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "BALSU.IS",
+    "date": "2026-12-29",
+    "entry": 7.9,
+    "score": 88,
+    "rsi": 75.36,
+    "vol_ratio": 1.83,
+    "stop": 7.6975,
+    "target": 8.305,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "BRSAN.IS",
+    "date": "2026-12-29",
+    "entry": 715.5,
+    "score": 90,
+    "rsi": 73.76,
+    "vol_ratio": 1.16,
+    "stop": 702.8571,
+    "target": 740.7857,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "BRYAT.IS",
+    "date": "2026-12-29",
+    "entry": 1141.0,
+    "score": 80,
+    "rsi": 67.24,
+    "vol_ratio": 2.89,
+    "stop": 1123.1071,
+    "target": 1176.7857,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "CCOLA.IS",
+    "date": "2026-12-29",
+    "entry": 77.75,
+    "score": 110,
+    "rsi": 63.64,
+    "vol_ratio": 1.75,
+    "stop": 77.0514,
+    "target": 79.1471,
+    "setup_type": "PULLBACK",
+    "status": "open"
+  },
+  {
+    "symbol": "ENERY.IS",
+    "date": "2026-12-29",
+    "entry": 17.3,
+    "score": 140,
+    "rsi": 64.81,
+    "vol_ratio": 2.09,
+    "stop": 17.1468,
+    "target": 17.6064,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "ENKAI.IS",
+    "date": "2026-12-29",
+    "entry": 83.2,
+    "score": 88,
+    "rsi": 76.87,
+    "vol_ratio": 1.24,
+    "stop": 82.0429,
+    "target": 85.5143,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "EREGL.IS",
+    "date": "2026-12-29",
+    "entry": 31.76,
+    "score": 110,
+    "rsi": 73.97,
+    "vol_ratio": 1.96,
+    "stop": 31.4407,
+    "target": 32.3986,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "FROTO.IS",
+    "date": "2026-12-29",
+    "entry": 61.7,
+    "score": 80,
+    "rsi": 63.79,
+    "vol_ratio": 1.68,
+    "stop": 61.1054,
+    "target": 62.8893,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "GARAN.IS",
+    "date": "2026-12-29",
+    "entry": 143.2,
+    "score": 90,
+    "rsi": 73.33,
+    "vol_ratio": 1.09,
+    "stop": 141.5714,
+    "target": 146.4571,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "GRSEL.IS",
+    "date": "2026-12-29",
+    "entry": 234.3,
+    "score": 135,
+    "rsi": 71.3,
+    "vol_ratio": 2.12,
+    "stop": 230.1107,
+    "target": 242.6786,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "GUBRF.IS",
+    "date": "2026-12-29",
+    "entry": 274.25,
+    "score": 78,
+    "rsi": 75.23,
+    "vol_ratio": 1.7,
+    "stop": 269.2679,
+    "target": 284.2143,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "HALKB.IS",
+    "date": "2026-12-29",
+    "entry": 40.1,
+    "score": 88,
+    "rsi": 76.03,
+    "vol_ratio": 1.36,
+    "stop": 39.5064,
+    "target": 41.2871,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "KCAER.IS",
+    "date": "2026-12-29",
+    "entry": 10.65,
+    "score": 118,
+    "rsi": 76.19,
+    "vol_ratio": 1.72,
+    "stop": 10.4196,
+    "target": 11.1107,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "KCHOL.IS",
+    "date": "2026-12-29",
+    "entry": 184.3,
+    "score": 83,
+    "rsi": 76.74,
+    "vol_ratio": 1.11,
+    "stop": 182.7571,
+    "target": 187.3857,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "MGROS.IS",
+    "date": "2026-12-29",
+    "entry": 413.5,
+    "score": 80,
+    "rsi": 71.82,
+    "vol_ratio": 1.4,
+    "stop": 408.25,
+    "target": 424.0,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "MPARK.IS",
+    "date": "2026-12-29",
+    "entry": 460.75,
+    "score": 120,
+    "rsi": 66.67,
+    "vol_ratio": 1.81,
+    "stop": 455.4732,
+    "target": 471.3036,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "OYAKC.IS",
+    "date": "2026-12-29",
+    "entry": 16.55,
+    "score": 70,
+    "rsi": 62.04,
+    "vol_ratio": 1.32,
+    "stop": 16.3518,
+    "target": 16.9464,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "PETKM.IS",
+    "date": "2026-12-29",
+    "entry": 15.25,
+    "score": 135,
+    "rsi": 63.54,
+    "vol_ratio": 1.56,
+    "stop": 15.0421,
+    "target": 15.6657,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "SASA.IS",
+    "date": "2026-12-29",
+    "entry": 1.27,
+    "score": 70,
+    "rsi": 54.55,
+    "vol_ratio": 1.96,
+    "stop": 1.2421,
+    "target": 1.3257,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "TABGD.IS",
+    "date": "2026-12-29",
+    "entry": 179.0,
+    "score": 108,
+    "rsi": 77.25,
+    "vol_ratio": 1.37,
+    "stop": 175.4429,
+    "target": 186.1143,
+    "setup_type": "BREAKOUT",
+    "status": "open"
+  },
+  {
+    "symbol": "TOASO.IS",
+    "date": "2026-12-29",
+    "entry": 296.75,
+    "score": 100,
+    "rsi": 68.97,
+    "vol_ratio": 1.5,
+    "stop": 293.5089,
+    "target": 303.2321,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "TSKB.IS",
+    "date": "2026-12-29",
+    "entry": 8.83,
+    "score": 80,
+    "rsi": 71.43,
+    "vol_ratio": 1.19,
+    "stop": 8.7154,
+    "target": 9.0593,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "TURSG.IS",
+    "date": "2026-12-29",
+    "entry": 2.59,
+    "score": 70,
+    "rsi": 56.25,
+    "vol_ratio": 1.34,
+    "stop": 2.5429,
+    "target": 2.6843,
+    "setup_type": "WEAK",
+    "status": "open"
+  },
+  {
+    "symbol": "VAKBN.IS",
+    "date": "2026-12-29",
+    "entry": 27.4,
+    "score": 83,
+    "rsi": 78.26,
+    "vol_ratio": 1.0,
+    "stop": 27.085,
+    "target": 28.03,
+    "setup_type": "BREAKOUT",
     "status": "open"
   }
 ]
