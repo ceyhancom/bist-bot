@@ -38328,8 +38328,8 @@
     "exit_date": "2026-12-22",
     "result_pct": -1.79,
     "close_reason": "STOP",
-    "cooldown_until": "2026-12-22T12:18:58.616624+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "ENKAI.IS",
@@ -38526,8 +38526,8 @@
     "exit_date": "2026-12-22",
     "result_pct": -1.21,
     "close_reason": "STOP",
-    "cooldown_until": "2026-12-22T12:19:02.129660+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "TAVHL.IS",
@@ -38670,8 +38670,8 @@
     "exit_date": "2026-12-23",
     "result_pct": -2.3,
     "close_reason": "STOP",
-    "cooldown_until": "2026-12-23T11:37:46.684480+03:00",
-    "cooldown_reason": "STOP"
+    "cooldown_until": null,
+    "cooldown_reason": null
   },
   {
     "symbol": "DOHOL.IS",
@@ -40022,5 +40022,41 @@
     "close_reason": "STOP",
     "cooldown_until": "2026-12-30T13:33:18.769880+03:00",
     "cooldown_reason": "STOP"
+  },
+  {
+    "symbol": "CLEBI.IS",
+    "date": "2026-12-31",
+    "entry": 1251.0,
+    "highest_price": 1251.0,
+    "stop": 1235.5714,
+    "target": 1281.8571,
+    "trailing_stop": null,
+    "score": 90,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "ENJSA.IS",
+    "date": "2026-12-31",
+    "entry": 113.3,
+    "highest_price": 113.3,
+    "stop": 111.1679,
+    "target": 117.5643,
+    "trailing_stop": null,
+    "score": 90,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "SAHOL.IS",
+    "date": "2026-12-31",
+    "entry": 76.65,
+    "highest_price": 76.65,
+    "stop": 75.3978,
+    "target": 79.1544,
+    "trailing_stop": null,
+    "score": 130,
+    "setup_type": "PULLBACK",
+    "status": "open"
   }
 ]

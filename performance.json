@@ -35582,5 +35582,41 @@
     "exit_date": "2026-12-30",
     "result_pct": -1.15,
     "close_reason": "STOP"
+  },
+  {
+    "symbol": "CLEBI.IS",
+    "date": "2026-12-31",
+    "entry": 1251.0,
+    "score": 90,
+    "rsi": 71.43,
+    "vol_ratio": 1.13,
+    "stop": 1235.5714,
+    "target": 1281.8571,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "ENJSA.IS",
+    "date": "2026-12-31",
+    "entry": 113.3,
+    "score": 90,
+    "rsi": 66.38,
+    "vol_ratio": 1.09,
+    "stop": 111.1679,
+    "target": 117.5643,
+    "setup_type": "TREND",
+    "status": "open"
+  },
+  {
+    "symbol": "SAHOL.IS",
+    "date": "2026-12-31",
+    "entry": 76.65,
+    "score": 130,
+    "rsi": 59.46,
+    "vol_ratio": 4.87,
+    "stop": 75.3978,
+    "target": 79.1544,
+    "setup_type": "PULLBACK",
+    "status": "open"
   }
 ]
